@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeFix Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#">HomeFix<span>Connect</span></a>
+    <nav>
+      <a href="#pros">Find a pro</a>
+      <a href="#request">Request a fix</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Something broke.<br>Get it fixed today.</h1>
+      <p>Browse trusted local repair pros, then send one request and hear back fast.</p>
+      <a class="btn" href="#request">Request a fix</a>
+    </section>
+
+    <section id=a"pros">
+      <h2>Pros near you</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="Plumber">Plumbers</button>
+        <button class="chip" data-filter="Electrician">Electricians</button>
+        <button class="chip" data-filter="Carpenter">Carpenters</button>
+        <button class="chip" data-filter="Painter">Painters</button>
+      </div>
+      <div class="grid" id="proList"></div>
+    </section>
+
+    <section id="request">
+      <h2>Request a fix</h2>
+      <form id="requestForm" novalidate>
+        <label>Your name
+          <input type="text" id="name" placeholder="e.g. Sita Sharma">
+        </label>
+        <label>Phone number
+          <input type="tel" id="phone" placeholder="98XXXXXXXX">
+        </label>
+        <label>What needs fixing?
+          <select id="service">
+            <option value="">Choose a service</option>
+            <option>Plumber</option>
+            <option>Electrician</option>
+            <option>Carpenter</option>
+            <option>Painter</option>
+          </select>
+        </label>
+        <label>Describe the problem
+          <textarea id="details" rows="4" placeholder="Kitchen tap is leaking under the sink..."></textarea>
+        </label>
+        <p class="error" id="error"></p>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+      <p class="success" id="success" hidden></p>
+    </section>
+  </main>
+
+  <footer>© 2026 HomeFix Connect</footer>
+  <script src="script.js"></script>
+</body>
+</html>
